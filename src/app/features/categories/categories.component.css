@@ -1,0 +1,15 @@
+.bg-i{
+    background-image: linear-gradient(rgba(0,0,0,0.5)15%,rgba(0,0,0,0.5)15%),url(/images/header-bg.jpg)
+}
+
+.bg-image {
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+  background-size: cover;
+  background-position: center center;
+  
+}
+
+
+
+   

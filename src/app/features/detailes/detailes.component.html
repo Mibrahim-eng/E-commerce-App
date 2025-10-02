@@ -1,0 +1,28 @@
+<section class="py-14 main-i">
+    <div class="container pt-15">
+        
+
+        <div class="grid sm:grid-cols-12 items-center">
+
+            <div class="col-span-3">
+                <img [src]="productDetails.imageCover" class="w-full rounded-full" alt="">
+            </div>
+            <div class="col-span-9 m-6 ">
+                <h2 class="py-3 mt-8 font-medium h-c text-4xl"> {{productDetails.title}} </h2>
+                <p class="py-4 mt-3 text-2xl"> {{productDetails.description}} </p>
+                <span class="py-4 mt-3"> {{productDetails.category.name}} </span>
+
+                <div class="flex justify-between items-center py-4 mt-1 ">
+                    <span class="text-[25px]"> {{productDetails.price}} EGP </span>
+                    <span><i class="fas fa-star text-yellow-500"></i> {{productDetails.ratingsAverage}} </span>
+                </div>
+                <button class="btn  mt-4">Add to Cart</button>
+            </div>
+            
+        </div>
+
+        
+    
+
+    </div>
+</section>

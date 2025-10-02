@@ -1,0 +1,7 @@
+#card .inner img {
+    transition: all , 2s;
+}
+#card .inner:hover img {
+    transform: scale(1.1);
+    border-radius: 20px;
+}

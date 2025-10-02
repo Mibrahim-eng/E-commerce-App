@@ -1,0 +1,42 @@
+<section class="bg-c  py-8 ">
+    <section class=" p-10 my-17  md:w-1/2 mx-auto shadow rounded ">
+    <h1 class="text-center text-4xl my-3">CheckOut</h1>
+
+    <form [formGroup]="checkOutForm" (ngSubmit)="submitForm()">
+
+        <app-input 
+        [element]="'text'" 
+        [control]="checkOutForm.get('shippingAddress')?.get('details')"
+        [idInput]="'detailes'"
+        [lableInput]="'Detailes'"
+        ></app-input>
+        <app-input 
+        [element]="'input'" 
+        [control]="checkOutForm.get('shippingAddress')?.get('phone')"
+        [idInput]="'phone'"
+        [lableInput]="'Phone'"
+        [typeInput]="'tel'"
+        >
+         accept only egypt phone numbers
+    </app-input>
+        <app-input 
+        [element]="'input'" 
+        [control]="checkOutForm.get('shippingAddress')?.get('city')"
+        [idInput]="'city'"
+        [lableInput]="'City'"
+        [typeInput]="'text'"
+        ></app-input>
+
+        <div class="flex items-center space-x-10">
+
+            <button class="btn">Bayment By Visa</button>
+            <button class="btn">Bayment By Cash</button>
+        </div>
+
+        
+    </form>
+
+
+
+</section>
+</section>

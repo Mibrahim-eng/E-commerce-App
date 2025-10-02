@@ -1,0 +1,37 @@
+{
+    "navbar": {
+        "home": "Home",
+        "products": "Products",
+        "categorise": "Categories",
+        "brands": "Brands",
+        "logout": "Logout",
+        "login": "Login",
+        "register": "Register",
+        "lang": "lang"
+    },
+    "login": {
+        "loginNow": "Login Now",
+        "email": "Email",
+        "password": "Password",
+        "login": "Login",
+        "resetPassword": "Reset Password"
+    },
+    "register": {
+        "registerTitle": "Register Now",
+        "name": "Name",
+        "email": "Email",
+        "password": "Password",
+        "rePassword": "Confirm Password",
+        "phone": "Phone",
+        "signup": "Sign Up"
+    },
+    "welcome": {
+        "login": "Login ",
+        "Register": "Register",
+        "Welcome To Our Store": "Welcome To Our Store"
+        
+    }
+}
+
+
+

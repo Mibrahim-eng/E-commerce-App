@@ -1,0 +1,21 @@
+<section class="py-14  ">
+    <div class="container">
+        <h2 class="text-4xl font-medium mb-4 pb-8   h-c  ">Shop Popular Categories <span><i class="fa-solid fa-layer-group hover:text-[black]"></i></span></h2>
+        
+
+        <owl-carousel-o [options]="customOptions">
+
+    @for (category of categoriesList; track category._id) {
+      <ng-template carouselSlide [id]="category._id">
+
+        <div class="py-2  rounded-full border-blue-300">
+            <img [src]="category.image" class="w-full  h-[300px] rounded hover:rounded-full" [alt]="category.name">
+            <h3 class="text-[20px] text-center font-medium my-3 text-white"> {{category.name}} </h3>
+        </div>
+        
+      </ng-template>
+    }
+
+  </owl-carousel-o>
+    </div>
+</section>

@@ -1,0 +1,68 @@
+@import "tailwindcss";
+@import "flowbite/src/themes/default";
+@plugin "flowbite/plugin";
+@source "../node_modules/flowbite";
+
+@utility container {
+  margin-inline:auto;
+}
+
+body{
+  font-family: "Edu NSW ACT Cursive", cursive;
+}
+
+@layer components{
+  .btn{
+    @apply disabled:bg-gray-600 disabled:cursor-not-allowed border border-blue-400 text-black py-2 mt-2 w-full bg-[#0156] cursor-pointer rounded hover:bg-[#001155ce] font-medium hover:text-white text-[20px] transition-all duration-300
+  }
+  .btn-i{
+    @apply disabled:bg-gray-600 disabled:cursor-not-allowed   text-black py-2 mt-2 w-full bg-[#0156] cursor-pointer rounded hover:bg-[#001155c9] font-medium hover:text-white text-[20px] transition-all duration-300
+  }
+
+
+  .main-input{
+    @apply block rounded-t-lg px-2.5 pb-2.5 pt-5 w-full text-sm text-gray-900  dark:bg-gray-700 border-0 border-b-2 border-gray-300 appearance-none dark:text-white dark:border-gray-600 dark:focus:border-blue-500 focus:outline-none focus:ring-0 focus:border-blue-600
+  }
+
+  .main-lable{
+    @apply absolute text-sm text-gray-500 dark:text-gray-400 duration-300 transform -translate-y-4 scale-75 top-4 z-10 origin-[0] start-2.5 peer-focus:text-blue-600 peer-focus:dark:text-blue-500 peer-placeholder-shown:scale-100 peer-placeholder-shown:translate-y-0 peer-focus:scale-75 peer-focus:-translate-y-4 rtl:peer-focus:translate-x-1/4 rtl:peer-focus:left-auto
+  }
+  .alert{
+    @apply flex p-4 mb-4 text-sm text-blue-800 rounded-lg bg-red-50 dark:bg-gray-800 dark:text-red-400
+  }
+  
+  .main-i{
+    @apply bg-gradient-to-r from-[#001155e0] via-[#001155e0] to-[#296a86]
+  }
+  .h-c{
+    @apply bg-gradient-to-r from-[#0078ff] to-[#b5ac49] text-transparent bg-clip-text inline-block
+  }
+
+  
+}
+
+
+:root{
+     --main-color: #478FAD;
+     
+}
+
+.btn-main {
+  background-color: var(--main-color);
+  padding: 7px 20px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  color: #fff;
+  cursor: pointer;
+  transition: background-color 0.5s;
+}
+.btn-main:disabled {
+  cursor: not-allowed;
+  background-color: #ccc;
+}
+.btn-main:disabled:hover {
+  background-color: #ccc;
+}
+.btn-main:hover {
+  background-color: #144a61;
+}
